@@ -13,6 +13,6 @@ public class till_multiple_ten {
             if(n%10==0){
                 break;
             }
-        }while(true);
+        } while(true);
     }
 }
