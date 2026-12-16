@@ -138,6 +138,91 @@ public class all {
             }
             System.out.println();
         }
+        System.out.println();
+    }
+
+    public static void rombus(int n){
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print("  ");
+            }
+            for(int j=1;j<=n;j++){
+                System.out.print("# ");
+            }
+            System.out.println();
+        }
+        System.out.println();
+    }
+
+    public static void hollow_rombus(int n){
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print("  ");
+            }
+            for(int j=1;j<=n;j++){
+                if(i==1 || i==n || j==1 || j==n){
+                    System.out.print("# ");
+                }
+                else{
+                    System.out.print("  ");
+                }
+            }
+            System.out.println();
+        }
+        System.out.println();
+    }
+
+    public static void dimond(int n){
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print("  ");
+            }
+
+            for(int j=1;j<=2*i-1;j++){
+                System.out.print("# ");
+            }
+            System.out.println();
+        }
+        for(int i=n;i>=1;i--){
+            for(int j=1;j<=n-i;j++){
+                System.out.print("  ");
+            }
+
+            for(int j=1;j<=2*i-1;j++){
+                System.out.print(" #");
+            }
+            System.out.println();
+        }
+        System.out.println();
+    }
+
+    public static void number_pyramid(int n){
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print("  ");
+            }
+            for(int j=1;j<=i;j++){
+                System.out.print("  "+i+" ");
+            }
+            System.out.println();
+        }
+        System.out.println();
+    }
+    public static void palindromic(int n){
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print("  ");
+            }
+            for(int j=i;j>=1;j--){
+                System.out.print(j+" ");
+            }
+            for(int j=2;j<=i;j++){
+                System.out.print(j+" ");
+            }
+            System.out.println();
+        }
+
+        
     }
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
@@ -158,5 +243,10 @@ public class all {
        floyd_triangle(n);
        zero_one(n);
        butterFly(n);
+       rombus(n);
+       hollow_rombus(n);
+       dimond(n);
+       number_pyramid(n);
+       palindromic(n);
     }
 }
