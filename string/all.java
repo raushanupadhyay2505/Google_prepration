@@ -27,6 +27,30 @@ public class all {
         }
         System.out.println(s+" is palindrom");
     }
+
+    public static void sortest_path(String s){
+        int x=0;
+        int y=0;
+
+        for(int i=0;i<s.length();i++){
+            if(s.charAt(i)=='e'){
+                x=x+1;
+            }
+            else if(s.charAt(i)=='w'){
+                x=x-1;
+            }
+            else if(s.charAt(i)=='n'){
+                y=y+1;
+            }
+            else{
+                y=y-1;
+            }
+        }
+
+        long d=x*x+y*y;
+
+        System.out.println("The sortest distance is "+(Math.sqrt(d)));
+    }
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
 
@@ -44,6 +68,7 @@ public class all {
         // System.out.println(name);
 
         //all_character(s);
-        palindrom(s);
+        //palindrom(s);
+        sortest_path(s);
     }
 }
